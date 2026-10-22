@@ -6,6 +6,6 @@ title: 'Notes'
 
 These are some notes: 
 
-[Reciprocity](/reciprocitynew.pdf)
+[Reciprocity](/reciprocity.pdf)
 [Dirichlet characters and Cyclotomic Fields](/cyc.pdf)
 [Moduli Space](/modulispace.pdf)
